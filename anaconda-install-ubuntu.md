@@ -2,11 +2,11 @@
 
 1. 左側のアイコンの並びの一番上 Ubuntu アイコンをクリックし、"Terminal" と入力してください。Termnal が検索されるので、これをクリックします。
 
-![Anaconda-INS-macOS01](images/python-exec-ubuntu-01.png)
+![Anaconda-INS-Ubuntu01](images/python-exec-ubuntu-01.png)
 
 2. 「端末」が起動しますので、Anaconda のインスーラがダウンロードされたフォルダに移動し、"bash Anaconda3-4.3.1-Linux-x86_64.sh" を実行してください。
 
-![Anaconda-INS-macOS01](images/anaconda-install-ubuntu-01.png)
+![Anaconda-INS-Ubuntu01](images/anaconda-install-ubuntu-01.png)
 
 3. インストーラが起動します。リターンキーを押してください。
 
