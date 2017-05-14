@@ -8,11 +8,11 @@
 
 ![Anaconda-DL-Ubuntu02](images/anaconda-download-ubuntu-02.png)
 
-　　　　2-1. 使っている Ubuntu が64ビット版か32ビット版かを確認するには Ubuntu のメニューを右端にある歯車のアイコンをクリックして「このコンピューターについて」を選択します。
+  + 使っている Ubuntu が64ビット版か32ビット版かを確認するには Ubuntu のメニューを右端にある歯車のアイコンをクリックして「このコンピューターについて」を選択します。
 
 ![Anaconda-DL-Ubuntu03](images/anaconda-download-ubuntu-03.png)
 
-　　　　2-2. 表示されるダイアログの「OSの種別」に64ビット版か32ビット版かが示されています。
+  + 表示されるダイアログの「OSの種別」に64ビット版か32ビット版かが示されています。
 
 ![Anaconda-DL-Ubuntu04](images/anaconda-download-ubuntu-04.png)
 
