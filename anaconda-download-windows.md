@@ -4,7 +4,7 @@
 
 ![Anaconda-DL-Win01](images/anaconda-download-win-01.png)
 
-2. 少し下にスクロールするとダウンロードのリンクがあります。デフォルトで「Download of Windows」のタブが選択されています。　今回は「Python 3.6 version」を使います。使っている Windows が64ビット版か32ビット版によって、ダウンロードするインストーラのリンクをクリックします。
+2. 少し下にスクロールするとダウンロードのリンクがあります。デフォルトで「Download for Windows」のタブが選択されています。　今回は「Python 3.6 version」を使います。使っている Windows が64ビット版か32ビット版によって、ダウンロードするインストーラのリンクをクリックします。
 
 ![Anaconda-DL-Win02](images/anaconda-download-win-02.png)
 
