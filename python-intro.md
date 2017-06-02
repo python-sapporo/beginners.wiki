@@ -6,9 +6,9 @@
 
 以下の各OSの python 起動方法にしたがって Python を対話モードで起動してください。
 
-* [Windows の場合](python-exec-win.md)
-* [macOS の場合](python-exec-macos.md)
-* [Ubuntu の場合](python-exec-ubuntu.md)
+* [Windows の場合](python-exec-win)
+* [macOS の場合](python-exec-macos)
+* [Ubuntu の場合](python-exec-ubuntu)
 
 ## Hello, world
 
