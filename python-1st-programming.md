@@ -7,9 +7,9 @@
 
 今回、各OSの開発環境を統一するために Anaconda に標準で付属している Spyder という開発環境を使います。以下の各OSの起動方法にしたがって Spyder を起動してください。
 
-* [Windows の場合](spyder-exec-win.md)
-* [macOS の場合](spyder-exec-macos.md)
-* [Ubuntu の場合](spyder-exec-ubuntu.md)
+* [Windows の場合](spyder-exec-win)
+* [macOS の場合](spyder-exec-macos)
+* [Ubuntu の場合](spyder-exec-ubuntu)
 
 ## Hello, world を非対話モードで実行する。
 
