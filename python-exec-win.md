@@ -4,7 +4,7 @@
 
 ![Python-Exec-Win01](images/python-exec-win-01.png)
 
-2. Anaconda Prompt が起動します。"python" と入力してリターンキーを押すと、Python が対話モードで起動します。
+2. Anaconda Prompt が起動します。"python" と入力してリターンキー(Enter キー)を押すと、Python が対話モードで起動します。
 
 ![Python-Exec-Win02](images/python-exec-win-02.png)
 
@@ -12,3 +12,4 @@
 
 4. "python " と入力した後に python プログラム(スクリプト)を記述したファイルを指定すると、対話モードではなくスクリプト実行モードで起動します。これについては後で説明します。
 
+5. Python の対話モードを終了するには Ctrl-Z (Ctrl キーと Z を同時に押す)の後に リターンキーを押します。
