@@ -97,11 +97,11 @@ Requestsを使用して、Webページの内容(HTML)を取得します。res.co
         url = sponsor.h3.a['href']
         name = sponsor.h4.text
         print(name, url)
-	```
+```
 
 最後に、このスクリプトが実行された時に、main()関数を実行するように指定します。
 
-```
+```python
 if __name__ == '__main__':
     main()
 ```
