@@ -157,7 +157,7 @@ Beautiful Soup で HTML を解析して値が取り出せましたが、どの�
 
 一つのスポンサーの情報は &lt;div class="sponsor-content"&gt; の中に入っている
 スポンサーのURLは &lt;h3&gt; タグの中の &lt;a&gt; タグの href アトリビュートに入っている
-スポンサー名は &ly;h4&gt; タグで囲まれた中に入っている
+スポンサー名は &lt;h4&gt; タグで囲まれた中に入っている
 HTMLの構造がわかったところで、もう一度HTMLを解析しているコードを見てみます。
 
 ```python
