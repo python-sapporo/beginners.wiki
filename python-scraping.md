@@ -263,7 +263,7 @@ Pythonでのスクレイピングについてもいくつか書籍が出てい�
 * [Pythonクローリング＆スクレイピング ―データ収集・解析のための実践開発ガイド](http://gihyo.jp/book/2017/978-4-7741-8367-1)
 * [Pythonによるスクレイピング＆機械学習 開発テクニックBeautifulSoup、scikit-learn、TensorFlowを使ってみよう](http://www.socym.co.jp/book/1079)
 
-## 余談；Pythonのコーディングスタイルガイド「pep8」
+## 余談：Pythonのコーディングスタイルガイド「pep8」
 
 Pythonには [pep8](https://pep8-ja.readthedocs.io/ja/latest/)（ペップエイト） というコーディングスタイルガイドがあります。 チームで開発をする際、人によってプログラムコードの書き方がバラバラだと読みにくいコードになってしまいます。 そのため、pep8のルールに従う習慣を身につけておくとよいでしょう。
 
