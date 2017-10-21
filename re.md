@@ -166,13 +166,14 @@ if matchObj is not None:
 前のパターンの選択にも出てみましたが、括弧で囲ったパターンはグループでまとめることができます。
 
 ```python
-pattern = r'^(\d{4})/(\d{1,2})/(\d{1,2}'
+pattern = r'^(\d{4})/(\d{1,2})/(\d{1,2})'
 text = "2017/10/21 python application terminate: status=1"
 matchObj = re.search(pattern , text)
 if matchObj is not None:
     print(matchObj.group(0))
     print(matchObj.group(1))
     print(matchObj.group(2))
+    print(matchObj.group(3))
     print(matchObj.groups())
 ```
 
@@ -251,7 +252,7 @@ if matchObj is not None:
 ## 練習問題
 
 ```puyhon
-text = 'I am beginner python coder.'
+text = 'I am python coder.'
 ```
 
 この text 変数に格納された文字列を正規表現パターンを使った置換を使って 'I am python expert.' に置換して表示してください。
