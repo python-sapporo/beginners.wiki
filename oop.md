@@ -110,10 +110,10 @@ class StudentSet:
         self.students.append(student)
         
     def avg_score(self):
-        sum = 0
+        total = 0
         for st in self.students:
-            sum += st.get_score()
-        return sum / len(self.students)
+            total += st.get_score()
+        return total / len(self.students)
 
 s1 = Student('中村', 90)
 s2 = Student('鈴木', 85)
