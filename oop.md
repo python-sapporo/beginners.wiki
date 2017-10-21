@@ -83,3 +83,48 @@ mybmi.print()
 
 学生のクラスを定義しましょう。属性として名前(name)と成績(score: 0-100 の範囲)を持ちます。さらに、学生の集まりを表すクラスを定義して成績の平均を求められるようにしてみましょう。
 
+解答例：
+
+```python
+# 学生クラス
+class Student:
+    def __init__(self, name, score = 0):
+        self.name = name
+        self.score = score
+    
+    def set_score(self, score):
+        self.score = score
+    
+    def get_name(self):
+        return self.name
+    
+    def get_score(self):
+        return self.score
+
+# 学生の集まりのクラス
+class StudentSet:
+    def __init__(self):
+        self.students = []
+
+    def add_student(self, student):
+        self.students.append(student)
+        
+    def avg_score(self):
+        sum = 0
+        for st in self.students:
+            sum += st.get_score()
+        return sum / len(self.students)
+
+s1 = Student('中村', 90)
+s2 = Student('鈴木', 85)
+s3 = Student('山内', 80)
+s4 = Student('稲地', 70)
+
+students = StudentSet()
+students.add_student(s1)
+students.add_student(s2)
+students.add_student(s3)
+students.add_student(s4)
+avg = students.avg_score()
+print(avg)
+```
