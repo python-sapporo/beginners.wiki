@@ -14,7 +14,7 @@ class MyInteger:
    # メソッド：コンストラクタ：オブジェクト作成時に自動で呼ばれる
    def __init__(self):
        '''初期化処理'''
-       self.ivalue = byteatrray(10)  # 属性：整数を10バイトの配列で内部に持つ
+       self.ivalue = bytearray(10)  # 属性：整数を10バイトの配列で内部に持つ
        pass
 
   # メソッド：代入
