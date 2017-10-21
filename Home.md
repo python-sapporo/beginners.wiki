@@ -30,3 +30,9 @@
 * [入出力](python-io)
 * [モジュール](python-module)
 * [簡単なアプリケーション作成](python-scraping)
+
+## 第３回目テキスト
+
+* [正規表現](re)
+* [オブジェクト指向プログラミング](oop)
+* [アプリケーション作成](application)
